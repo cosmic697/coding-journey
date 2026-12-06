@@ -1,0 +1,17 @@
+.DS_Store
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dylib
+*.class
+*.pyc
+__pycache__/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
