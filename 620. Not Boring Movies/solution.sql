@@ -1,0 +1,5 @@
+select id, movie, description, rating
+from cinema
+where description <> 'boring'
+and MOD(id, 2) = 1
+order by rating desc
