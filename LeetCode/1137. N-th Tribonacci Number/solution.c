@@ -11,6 +11,5 @@ int tribonacci(int n) {
         b = c;
         c = next;
     }
-
     return c;
 }
