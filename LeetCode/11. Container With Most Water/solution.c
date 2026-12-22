@@ -10,7 +10,6 @@ int maxArea(int* height, int heightSize) {
         if (area > max)
             max = area;
 
-        // move the smaller height
         if (height[left] < height[right])
             left++;
         else
